@@ -1,0 +1,20 @@
+ONLINE MULTIPLAYER SETUP
+
+The normal game still works by opening index.html.
+
+For online multiplayer, one computer needs to run the included server:
+
+1. Install Node.js if you do not have it.
+2. Open Command Prompt in this folder.
+3. Run: npm install
+4. Run: npm start
+5. Open index.html in a browser.
+6. Click Online Multiplayer.
+7. Server URL:
+   - Same computer: ws://localhost:8080
+   - Same Wi-Fi/LAN: ws://YOUR-COMPUTER-IP:8080
+8. Use the same room code on both computers.
+9. First computer types host.
+10. Second computer types guest.
+
+Note: This is a simple WebSocket relay. For friends outside your house, you would need port forwarding or host the server online.
